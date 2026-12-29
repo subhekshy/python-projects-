@@ -1,0 +1,22 @@
+2026-12-29 20:50:13,826 - INFO - Automation system started.
+2026-12-29 20:50:13,827 - INFO - Logging system is working successfully.
+2026-12-29 20:54:28,805 - INFO - Automation system started.
+2026-12-29 20:54:28,806 - INFO - Scraping process started.
+2026-12-29 20:54:28,806 - INFO - Running scraper.py
+2026-12-29 20:56:40,474 - INFO - Scraping completed successfully.
+2026-12-29 20:56:40,474 - INFO - Running data_cleaning.py
+2026-12-29 20:56:41,230 - INFO - Data cleaning completed successfully.
+2026-12-29 20:56:41,230 - INFO - Running data_analysis.py
+2026-12-29 20:56:42,025 - INFO - Data analysis completed successfully.
+2026-12-29 20:56:42,096 - INFO - All automation tasks completed successfully.
+2026-12-29 20:57:42,224 - INFO - Scraping process started.
+2026-12-29 20:57:42,225 - INFO - Running scraper.py
+2026-12-29 20:59:39,641 - INFO - Automation stopped by user.
+2026-12-29 21:01:18,549 - INFO - Automation system started.
+2026-12-29 21:01:18,549 - INFO - Scraping process started.
+2026-12-29 21:01:18,550 - INFO - Running scraper.py
+2026-12-29 21:01:18,706 - ERROR - Automation failed: Command '['C:\\Program Files\\Python313\\python.exe', 'scraper.py']' returned non-zero exit status 1.
+2026-12-29 21:02:18,760 - INFO - Scraping process started.
+2026-12-29 21:02:18,761 - INFO - Running scraper.py
+2026-12-29 21:02:18,907 - ERROR - Automation failed: Command '['C:\\Program Files\\Python313\\python.exe', 'scraper.py']' returned non-zero exit status 1.
+2026-12-29 21:03:09,384 - INFO - Automation stopped by user.
