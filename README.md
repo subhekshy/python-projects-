@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Automated Web Data Collection System
 
 ## 1. Project Overview
@@ -144,3 +145,7 @@ A voice-enabled calculator developed using Python. It performs basic mathematica
 **Technologies Used:**
 - Python
 - Pyttsx3
+=======
+# python-projects-
+My Python projects including web scraping, automation, voice assistant, and calculator.
+>>>>>>> 3e748f73b069b63fbd582d0a5308d474a99f4b2e
